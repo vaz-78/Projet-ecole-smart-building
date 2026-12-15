@@ -1,85 +1,108 @@
 # Séance 3 — mercredi 16 déc. 2026 : présentation orale du point d'étape
 
-## Le format
+*Version 2 du 15 déc. au soir : le diaporama a été entièrement refait. Si ton membre a vu une version plus ancienne, préviens-le que tout a changé.*
 
-- **30 minutes** : 20 min d'oral, 10 min de questions du jury.
-- **10 slides**, préparées par Valentin. Le lien du diaporama est partagé par Valentin sur le Teams de l'équipe.
-- **Tout le monde parle.** Chacun présente son lot : c'est demandé, et le jury veut voir que chaque membre comprend le projet, pas seulement le porteur.
+## Le format (fiche consigne Ynov)
+
+- **10 minutes de présentation + 15 minutes de questions** du jury.
+- **10 slides, 1 minute chacune.** Une minute, c'est environ 150 mots : il faut aller à l'essentiel.
+- **Note collective, avec un malus si un membre paraît peu contributif.** Chacun doit donc parler, et surtout savoir répondre aux questions. Les 15 minutes de questions comptent plus que les 10 minutes d'oral.
+- **Le jury n'est pas technicien.** Ton commercial : on vend un projet à un client (l'école), pas un cours d'informatique. Pas de jargon, des images, des chiffres.
+- Le lien du diaporama est partagé par Valentin sur le Teams de l'équipe.
 
 ## Le déroulé, slide par slide
 
-| # | Slide | Qui | Durée | Le message en une phrase |
-|---|---|---|---|---|
-| 1 | Campus Twin (titre) | Valentin | 1 min | On construit le « système d'exploitation » d'un bâtiment du campus. |
-| 2 | Pourquoi un BOS ? | Valentin | 2 min | Chaque équipement parle sa langue ; le BOS traduit tout dans un modèle commun. Le décret BACS l'impose. |
-| 3 | Quatre couches (architecture) | **William** | 2 min | Maquette → modèle Brick → données → usages, reliés par un seul nom par salle. |
-| 4 | Quatre lots, un responsable | Valentin | 1 min 30 | Chacun fait son vrai métier, chaque lot se teste seul. |
-| 5 | Calendrier des 11 séances | Valentin | 2 min | Cadrer, fondations, relier, montrer, prévoir, démo. |
-| 6 | Lot 1 · Maquette | **Axelle** | 2 min 30 | La maquette est la base : une pièce par salle, avec son code. |
-| 7 | Lot 2 · Inventaire | **William** | 2 min 30 | L'inventaire dit ce que sont les choses et ce qu'on y mesure, dans le vocabulaire Brick. |
-| 8 | Lot 3 · Données et IA | **Saoban** | 2 min 30 | On apprend à lire les mesures et à repérer ce qui cloche, avant toute IA. |
-| 9 | Les indicateurs (KPI) | **Saoban** | 2 min | Pilotage du projet en haut, ce que le BOS mesurera dans chaque salle en bas. |
-| 10 | Suite et risques | Valentin | 2 min | Objectifs de la séance 4, trois risques et leurs parades. |
+| # | Slide | Qui | Le message en une phrase |
+|---|---|---|---|
+| 1 | Accroche | Valentin | « Salle 204, on étouffe. Salle 206, chauffée pour personne. Le bâtiment ne le sait pas. » |
+| 2 | Le besoin : notre client, l'école | Valentin | L'école pilote son bâtiment à l'aveugle, et le décret BACS va l'obliger à s'équiper. |
+| 3 | La solution | **William** | Un jumeau numérique : le bâtiment qui voit, comprend et agit. |
+| 4 | L'agent IA | **Saoban** | Une IA qui pilote le bâtiment et explique chaque décision ; objectif des séances 9-10, en simulation. |
+| 5 | Objectifs mesurables | **Saoban** | Cinq objectifs vérifiables à l'oral final, chacun avec un chiffre cible. |
+| 6 | L'équipe | **Axelle** | Quatre métiers, quatre missions, chacune testable seule. |
+| 7 | Rétroplanning | **Axelle** | Onze séances, cinq jalons. |
+| 8 | Preuves d'avancement | **William** | On ne part pas de rien : ce qui est déjà fait, et un prototype qui tourne. |
+| 9 | Risques | Valentin | Quatre risques classés par gravité, chacun avec sa parade. |
+| 10 | Nos besoins | Valentin | Quatre demandes concrètes à l'école. Puis : « À vous. » |
 
-**BIM 1 = Axelle** (maquette), **BIM 2 = William** (inventaire et schéma).
+## Ce que chacun dit et prépare
 
-## Ce que chacun doit préparer
+### William (BIM 2) — slides 3 et 8
 
-### Axelle (BIM 1) — slide 6 (Maquette)
+**Slide 3, la solution (1 min).** Campus Twin, c'est le jumeau numérique du campus : une copie virtuelle du bâtiment, vivante. **Il voit**, grâce à des capteurs dans les salles (air, température, présence). **Il comprend**, parce que la maquette 3D sait où est chaque salle et chaque capteur. **Il agit** : il alerte, il affiche, et il pilote. Montrer l'image : quand l'air d'une salle devient mauvais, elle passe au rouge dans la maquette.
 
-**Ce que tu dis** (≈ 2 min 30) : ta partie, c'est la maquette, la base de tout. Tu modélises l'étage dans Revit sans détail inutile : murs, portes, et surtout une pièce par salle avec son code. Pourquoi le code compte autant : c'est lui qui permettra de retrouver la mesure du capteur dans la bonne salle. Puis : ce qui est fait, ce qui reste, ce que tu fais à la séance 4.
+**Slide 8, les preuves (1 min).** On ne part pas de rien. En deux séances : une règle de nommage commune, pour que chaque salle porte le même nom partout. Puis les chiffres de chaque lot. Et surtout, un prototype tourne déjà jour et nuit : de vrais capteurs, une base de données, une maquette 3D qui change de couleur. C'est le projet personnel de Valentin, déclaré, qui sert de socle : notre projet est donc atteignable.
 
-**À apporter / remplir sur la slide** :
-- quel bâtiment et quel étage ;
-- nombre de pièces modélisées / nombre total ;
-- pourcentage de codes conformes au contrat ;
-- nombre d'équipements placés dans la salle test ;
-- une **capture** : la maquette ouverte dans une visionneuse IFC (BIMvision, usBIM.viewer, ifc.app), une salle sélectionnée avec son code visible.
+**À apporter** : les trois chiffres de la slide 8 (salles modélisées par Axelle, lignes de ton inventaire, requêtes de Saoban : demande-les aux autres ce matin), et ta charge en heures pour la slide 6.
 
-### William (BIM 2) — slides 3 et 7 (Architecture et Inventaire)
+### Saoban (Data/IA) — slides 4 et 5
 
-**Slide 3** (≈ 2 min) : on lit le schéma de gauche à droite. 1, la maquette décrit le bâtiment. 2, le modèle Brick dit ce qu'il y a dans chaque salle et ce que chaque capteur mesure. 3, les capteurs envoient leurs mesures dans une base. 4, on s'en sert pour afficher, alerter et prévoir. Ce qui relie tout : le code de la salle.
+**Slide 4, l'agent IA (1 min).** L'IA, tout le monde l'utilise pour écrire du texte. Nous, on la met aux commandes d'un bâtiment. Lire le journal de l'agent : à 2 h du matin, une salle vide est chauffée, il baisse la consigne et explique pourquoi ; à 7 h 30, il relance le chauffage parce qu'un cours commence ; à 10 h, il prévient l'enseignant que l'air est mauvais. Un exploitant virtuel qui ne dort jamais, et un humain qui voit tout et peut annuler. **Dire honnêtement** : c'est l'objectif des séances 9 et 10, d'abord en simulation.
 
-**Slide 7** (≈ 2 min 30) : la maquette dit *où* sont les choses ; l'inventaire dit *ce qu'elles sont* et *ce qu'on y mesure*. Brick, c'est un dictionnaire international : au lieu d'écrire « sonde CO2 » chacun à sa façon, on écrit `CO2_Level_Sensor`. Puis : combien de lignes sont faites, ce qui reste.
+**Slide 5, objectifs mesurables (1 min).** Des objectifs vérifiables, pas des promesses. À l'oral final : un étage entier modélisé (100 % des salles avec leur code) ; plus de 95 % des mesures bien reçues ; les trois pannes de capteur détectées seules (capteur muet, valeur figée, valeur absurde) ; un agent qui réduit d'au moins 30 % les heures de chauffage en salle vide, mesuré en simulation ; et n'importe qui comprend l'état d'une salle en moins de 5 secondes, testé sur des personnes extérieures.
 
-**À apporter / remplir** :
-- nombre de lignes dans l'inventaire, et pourcentage avec une classe Brick (l'inventaire Brick **n'est pas encore fait** : dis-le honnêtement, c'est l'objectif de la séance 4) ;
-- schéma d'architecture : fait ou en cours ;
-- une **capture** d'un extrait du tableau d'inventaire (colonnes code, type, salle, classe Brick).
+**À apporter** : le nombre de requêtes et de règles qui tournent (pour la slide 8), ta charge en heures.
 
-### Saoban — slides 8 et 9 (Données et KPI)
+### Axelle (BIM 1) — slides 6 et 7
 
-**Slide 8** (≈ 2 min 30) : ta partie, c'est ce qu'on fait des mesures. D'abord savoir les lire : dernière valeur de chaque salle, moyenne par heure. Ensuite repérer ce qui cloche : un capteur qui n'envoie plus rien depuis 10 minutes, c'est une panne, et ta règle le signale. L'IA viendra après : on apprend d'abord ce que disent les données, sinon le modèle apprend n'importe quoi.
+**Slide 6, l'équipe (1 min).** On est quatre, chacun fait son vrai métier. Axelle construit la maquette du bâtiment. William fait l'inventaire de tout ce qu'il y a dans les salles. Saoban gère les données et l'IA. Valentin est chef de projet et assemble. Donner la charge de chacun. Chaque mission produit un résultat testable seul : si quelqu'un est absent, les autres ne sont pas bloqués. La compétence manquante (développement web) est couverte par le prototype de Valentin.
 
-**Slide 9** (≈ 2 min) : deux familles d'indicateurs. En haut, le pilotage du projet (séances, livrables, salles modélisées, points inventoriés). En bas, ce que le BOS mesurera en service : qualité de l'air (CO2 sous 1 000 ppm plus de 90 % du temps occupé), confort (19-21 °C), gaspillage (0 h de chauffage dans une salle vide), fiabilité des données (plus de 95 % des mesures reçues). Ce sont des **cibles**, calculées sur les vraies mesures plus tard.
+**Slide 7, le rétroplanning (1 min).** Onze séances, une toutes les trois semaines. Cinq jalons, chacun avec un livrable :
+- **J1, séance 5** : maquette et inventaire complets ;
+- **J2, séance 7** : mesures reliées aux salles, 3D vivante ;
+- **J3, séance 8** : alertes et tableau de bord ;
+- **J4, séance 10** : agent IA en simulation ;
+- **J5, oral final** : démo en direct.
 
-**À apporter / remplir** :
-- nombre de requêtes de lecture qui tournent (sur 5) et de règles d'anomalie validées (sur 3) ;
-- base de test utilisée (Docker / Postgres local) ;
-- une **capture** : le résultat de la règle « capteur muet » qui signale une salle sans mesure.
+Pour ne pas perdre le fil : un espace commun, un compte rendu à chaque séance, un assistant IA par membre. Les dates après la séance 3 sont estimées.
 
-### Valentin — slides 1, 2, 4, 5, 10
+**À apporter** : la charge en heures des quatre membres (à collecter ce matin), le nombre de salles modélisées et nommées (pour la slide 8), la date de la séance 1 et de l'oral final si tu les as.
 
-Ouverture, contexte, organisation, calendrier, conclusion. Il collecte les chiffres des autres **avant 12 h** pour les mettre dans les slides.
+### Valentin — slides 1, 2, 9, 10
 
-## Questions probables du jury (et l'idée de réponse)
+Accroche, besoin du client, risques, demandes à l'école. Il intègre les chiffres de chacun dans les slides.
 
-Chaque membre doit pouvoir répondre aux questions de son lot, et au moins aux trois premières.
+## Les trous à remplir dans les slides (avant le passage)
 
-1. **« C'est quoi la différence entre une GTB et un BOS ? »** La GTB pilote les équipements mais chacun nomme ses points comme il veut. Le BOS décrit tout dans un modèle commun (Brick) et ouvre les données aux applications.
-2. **« Pourquoi Brick et pas juste l'IFC ? »** L'IFC décrit le bâtiment tel qu'il est construit ; il ne connaît pas les points de mesure ni les séries de données. Brick décrit le bâtiment *en exploitation* : quel capteur mesure quoi, dans quelle salle.
-3. **« Vous avez accès aux données du campus ? »** Pas encore. En attendant, un simulateur produit des mesures réalistes : le projet reste démontrable.
-4. *(BIM 1)* « Comment vous assurez que les noms sont les mêmes partout ? » Le contrat d'interface, vérifié dans la visionneuse IFC sur chaque IfcSpace.
-5. *(BIM 2)* « Comment vous choisissez la classe Brick ? » Sur brickschema.org, et en cas de doute on tranche en équipe.
-6. *(Saoban)* « Pourquoi pas d'IA tout de suite ? » Sans données propres et comprises, un modèle apprend des erreurs. Les règles d'anomalie nettoient d'abord.
-7. **« Qui a fait la partie technique ? »** Un socle existant de Valentin (projet personnel), réutilisé et déclaré ; l'équipe construit les couches propres au campus.
+| Slide | Ce qui manque | Qui le fournit |
+|---|---|---|
+| 3 | Capture ou vidéo de la vue 3D (salle qui passe au rouge) | Valentin |
+| 6 | Charge en heures de chacun | chacun → Axelle |
+| 7 | Date de la séance 1 et date de l'oral final | Valentin ou Axelle |
+| 8 | Salles modélisées / lignes d'inventaire / requêtes qui tournent | Axelle / William / Saoban → William |
+
+**Personne n'invente un chiffre.** Si un chiffre n'est pas sûr, on dit « environ » ou on dit ce qui reste à faire. Exemple : l'inventaire Brick n'est pas encore fait, c'est l'objectif du jalon J1.
+
+## Les 15 minutes de questions : ce que le jury va probablement demander
+
+Avec le malus « membre peu contributif », **chaque membre doit pouvoir répondre aux questions 1 à 5**, et aux questions de son lot. Idée de réponse entre parenthèses.
+
+**Sur le projet (tout le monde)**
+1. « Concrètement, ça sert à quoi pour l'école ? » (Voir salle par salle l'air, la température, l'occupation ; arrêter de chauffer des salles vides ; se mettre en conformité avec le décret BACS.)
+2. « C'est quoi un jumeau numérique ? » (Une copie virtuelle du bâtiment, reliée aux capteurs, qui montre en direct ce qui s'y passe.)
+3. « Qu'est-ce qui vous différencie d'une GTB classique ? » (La GTB pilote les équipements, mais chaque installateur nomme les données à sa façon. Nous, on décrit tout dans un modèle commun relié à la maquette, et on ajoute un agent IA qui explique ses décisions.)
+4. « Vous avez accès aux données du campus ? » (Pas encore, c'est une de nos demandes. En attendant, un simulateur produit des mesures réalistes : le projet reste démontrable.)
+5. « Qui fait quoi, et qu'est-ce que toi tu as fait ? » (Sa mission en une phrase, et ce qu'il a déjà produit.)
+
+**Sur l'agent IA (Saoban d'abord, mais tout le monde doit savoir le résumer)**
+6. « L'IA peut-elle faire une bêtise ? » (Chaque action est visible et annulable par un technicien, et on commence en simulation, pas sur le vrai bâtiment.)
+7. « Pourquoi -30 % ? D'où vient ce chiffre ? » (C'est une cible qu'on mesurera en simulation, en comparant avec et sans l'agent les heures de chauffage dans des salles vides.)
+8. « L'IA, c'est ChatGPT ? » (Un modèle de langage qui lit l'état du bâtiment et propose ou applique une action, avec ses raisons ; le choix exact du modèle sera fait aux séances 9-10.)
+
+**Sur la maquette et l'inventaire (Axelle, William)**
+9. « Pourquoi un nom unique par salle est-il si important ? » (C'est ce qui relie la mesure du capteur à la bonne salle dans la maquette. Si le nom change en route, la donnée est perdue.)
+10. « Comment savez-vous ce qu'il y a dans chaque salle ? » (L'inventaire : salles, équipements, capteurs, chacun décrit avec le vocabulaire international Brick.)
+
+**Sur l'organisation (Valentin, Axelle)**
+11. « Le projet repose sur Valentin ? » (Non : chaque mission est indépendante et testable seule. Le prototype de Valentin est un socle déclaré, l'équipe construit tout ce qui est propre au campus.)
+12. « Comment vous gérez trois semaines entre deux séances ? » (Espace commun, comptes rendus, et un assistant IA par membre qui connaît le projet. C'est d'ailleurs comme ça qu'on a préparé cet oral.)
 
 ## Consigne pour l'assistant IA de chaque membre
 
 Ce soir ou demain matin, avec ton membre :
-1. Explique-lui le projet en 5 phrases (`docs/projet.md`), puis demande-lui de te le réexpliquer. Corrige.
-2. Explique sa ou ses slides et pourquoi chaque point compte. Vérifie qu'il sait définir chaque mot de sa slide (`docs/glossaire.md`).
-3. Aide-le à rassembler ses chiffres et sa capture. S'il lui manque une info, note-la dans le journal pour Valentin.
-4. **Répétition** : demande-lui d'écrire ou de dicter ce qu'il dirait, chronomètre approximatif à la clé (≈ 150 mots par minute). Fais-lui un retour franc : trop long, jargon, point manquant.
-5. **Simulation du jury** : pose-lui 3 questions de la liste ci-dessus, une à la fois, et corrige ses réponses.
-6. Dépose le compte rendu dans `journal/` avec ses chiffres, sa capture (ou le lien Teams), et ce qui reste fragile.
+1. Explique le projet en 5 phrases (`docs/projet.md`), puis demande-lui de te le réexpliquer **comme à un client non technicien**. Corrige.
+2. Prends ses deux slides : explique chaque idée et pourquoi elle est là. Vérifie qu'il sait définir chaque mot (`docs/glossaire.md`).
+3. Aide-le à rassembler ses chiffres (tableau des trous ci-dessus). S'il lui manque une info, note-la dans le journal pour Valentin.
+4. **Répétition chronométrée** : demande-lui d'écrire ou de dicter ce qu'il dirait pour chaque slide. **1 minute maximum, environ 150 mots.** Retour franc : trop long, jargon, idée manquante, phrase d'ouverture faible.
+5. **Simulation du jury** : pose-lui les questions 1 à 5, puis celles de son lot, **une à la fois**, comme un jury sceptique. Corrige chaque réponse. Insiste sur la question 5 : il doit savoir dire ce qu'il a personnellement fait.
+6. Dépose le compte rendu dans `journal/` : ses chiffres, son temps de parole estimé, les questions où il reste fragile.

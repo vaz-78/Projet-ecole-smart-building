@@ -10,7 +10,7 @@ Savoir interroger la base de mesures du BOS et poser les règles qui détectent 
 
 ## Tâches en cours
 
-1. **Présentation du 16 déc.** : slides 8 et 9 (voir `docs/seances/s03-presentation.md`).
+1. **Présentation du 16 déc.** : slides 4 (l'agent IA) et 5 (objectifs mesurables), voir `docs/seances/s03-presentation.md`.
 2. Base TimescaleDB : montée. Ranger dans `donnees/` les requêtes de lecture commentées (`requetes.sql`) :
    dernière mesure par salle ; moyenne par heure sur 24 h (`time_bucket`) ; min et max du jour ; salles au-dessus de 1 000 ppm de CO2 dans la dernière heure ; nombre de mesures par capteur et par heure.
 3. Règles d'anomalie en SQL (`anomalies.sql`) : capteur muet (aucune mesure depuis 10 min), valeur figée (écart-type nul sur 1 h), valeur aberrante (CO2 hors 350-5 000 ppm, température hors 5-40 °C). Les tester en coupant un capteur simulé.
