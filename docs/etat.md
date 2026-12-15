@@ -1,6 +1,6 @@
 # État du projet
 
-*Tenu par Valentin et son assistant. À lire en premier à chaque session. Dernière mise à jour : 15 déc. 2026.*
+*Tenu par Valentin et son assistant. À lire en premier à chaque session. Dernière mise à jour : 15 déc. 2026, 23 h 50.*
 
 ## Où on en est
 
@@ -11,9 +11,15 @@
 
 ## Ce qui est attendu maintenant
 
-**Demain, mercredi 16 déc. (séance 3) : présentation orale du point d'étape.** 30 minutes : 20 min d'oral, 10 min de questions, 10 slides. Chacun présente sa partie.
-→ Lis `docs/seances/s03-presentation.md` : ce que ton membre doit dire, ce qu'il doit apporter (chiffres, capture), et les questions probables du jury.
+**Mercredi 16 déc. (séance 3) : présentation orale du point d'étape.** 10 min de présentation (10 slides, 1 min chacune) + **15 min de questions**. Jury non technicien, ton commercial. **Note collective avec malus si un membre paraît peu contributif** : chacun parle deux slides (sauf Valentin, quatre) et doit savoir répondre aux questions.
+→ Lis `docs/seances/s03-presentation.md` (version 2, le diaporama a été entièrement refait le 15 au soir) : ce que ton membre dit, les chiffres à apporter, les questions probables du jury, et la répétition à faire avec lui.
 
-## Prochaine échéance après la présentation
+## Les jalons annoncés au jury
 
-Séance 4 (~6 janv.) : étage complet en IFC avec codes vérifiés, inventaire Brick relu par toute l'équipe, règles d'anomalie testées sur données simulées.
+- **J1, séance 5 (~27 janv.)** : maquette et inventaire complets.
+- **J2, séance 7** : mesures reliées aux salles, 3D vivante.
+- **J3, séance 8** : alertes et tableau de bord.
+- **J4, séance 10** : agent IA en simulation.
+- **J5, oral final** : démo en direct.
+
+Prochaine séance (S4, ~6 janv.) : avancer vers J1 (étage complet en IFC avec codes vérifiés, inventaire Brick), et tester les règles d'anomalie sur données simulées.

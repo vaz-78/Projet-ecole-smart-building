@@ -10,7 +10,7 @@ Dresser la liste de ce que le BOS doit connaître (espaces, équipements, mesure
 
 ## Tâches en cours
 
-1. **Présentation du 16 déc.** : slides 3 et 7 (voir `docs/seances/s03-presentation.md`) : expliquer le schéma d'architecture, chiffres de l'inventaire, une capture du tableau.
+1. **Présentation du 16 déc.** : slides 3 (la solution) et 8 (preuves d'avancement), voir `docs/seances/s03-presentation.md`. Collecter les chiffres de chaque lot pour la slide 8.
 2. Inventaire : une ligne par espace ou équipement, colonnes `code`, `nom`, `étage`, `type`, `contenu dans`, `mesures prévues`, `classe Brick`. Les codes doivent être exactement ceux de la maquette d'Axelle. **Pas encore fait** : objectif de la séance 4.
 3. Classes Brick à chercher sur https://brickschema.org (`Room`, `Floor`, `AHU`, `Radiator`, `CO2_Level_Sensor`…) ; en cas de doute, un « ? » et on tranche en équipe.
 4. Déposer l'inventaire et le schéma dans `inventaire/`.
