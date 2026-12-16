@@ -20,6 +20,7 @@ Dresser la liste de ce que le BOS doit connaître (espaces, équipements, mesure
 *(tenu à jour par son assistant à chaque compte rendu)*
 
 - 15 déc. : dépôt commun ouvert. Première session avec l'assistant à faire avant la présentation du 16 déc.
+- 16 déc. : relecture du diaporama, corrections et suggestions déposées dans `journal/2026-12-16_william_suggestions-presentation.md`.
 
 ## Compris / à revoir
 
