@@ -20,10 +20,12 @@ Dresser la liste de ce que le BOS doit connaître (espaces, équipements, mesure
 *(tenu à jour par son assistant à chaque compte rendu)*
 
 - 15 déc. : dépôt commun ouvert. Première session avec l'assistant à faire avant la présentation du 16 déc.
+- 16 déc. : relecture du diaporama, corrections et suggestions déposées dans `journal/2026-12-16_william_suggestions-presentation.md`.
+- 16 déc. (fin de matinée) : répétition des slides 3 et 8 et simulation du jury (Q1-5, 9, 10) faites. Slides prêtes, chiffres de la slide 8 en attente d'Axelle et Saoban.
 
 ## Compris / à revoir
 
 *(tenu à jour par son assistant)*
 
-- Compris : —
-- À revoir : —
+- Compris : différence maquette / jumeau numérique ; différence avec une GTB ; pourquoi un nom unique par salle ; rôle de l'inventaire et de Brick.
+- À revoir : arguments économies d'énergie et décret BACS (Q1) ; on pilote les équipements, pas les capteurs (Q2) ; citer le simulateur (Q4) ; dire ce qu'il a personnellement fait (Q5).
