@@ -1,6 +1,6 @@
 # Séance 3 — mercredi 16 déc. 2026 : présentation orale du point d'étape
 
-*Version 2 du 15 déc. au soir : le diaporama a été entièrement refait. Si ton membre a vu une version plus ancienne, préviens-le que tout a changé.*
+*Version 3 du 16 déc. matin : slide 10 remplacée (« Nos dépendances, nos replis ») et corrections de mise en page de William appliquées. L'orateur et la durée ne sont plus affichés sur les slides, seulement dans les notes.*
 
 ## Le format (fiche consigne Ynov)
 
@@ -23,7 +23,7 @@
 | 7 | Rétroplanning | **Axelle** | Onze séances, cinq jalons. |
 | 8 | Preuves d'avancement | **William** | On ne part pas de rien : ce qui est déjà fait, et un prototype qui tourne. |
 | 9 | Risques | Valentin | Quatre risques classés par gravité, chacun avec sa parade. |
-| 10 | Nos besoins | Valentin | Quatre demandes concrètes à l'école. Puis : « À vous. » |
+| 10 | Nos dépendances, nos replis | Valentin | Quatre points où l'on dépend de l'école : pour chacun, notre démarche et notre solution de repli. Puis : « À vous. » |
 
 ## Ce que chacun dit et prépare
 
@@ -60,7 +60,9 @@ Pour ne pas perdre le fil : un espace commun, un compte rendu à chaque séance,
 
 ### Valentin — slides 1, 2, 9, 10
 
-Accroche, besoin du client, risques, demandes à l'école. Il intègre les chiffres de chacun dans les slides.
+Accroche, besoin du client, risques, dépendances et replis. Il intègre les chiffres de chacun dans les slides.
+
+**Pourquoi la slide 10 a changé** : le jury note, il ne finance rien. On ne lui demande donc pas de ressources : on lui montre qu'on a identifié nos dépendances envers l'école (données de la GTB, plans, pose de capteurs, validation de l'agent IA), qu'on mène nous-mêmes les démarches, et qu'on a un repli pour chacune. Phrase clé : « Quoi qu'il arrive, la démo finale aura lieu. »
 
 ## Les trous à remplir dans les slides (avant le passage)
 
@@ -81,7 +83,7 @@ Avec le malus « membre peu contributif », **chaque membre doit pouvoir répond
 1. « Concrètement, ça sert à quoi pour l'école ? » (Voir salle par salle l'air, la température, l'occupation ; arrêter de chauffer des salles vides ; se mettre en conformité avec le décret BACS.)
 2. « C'est quoi un jumeau numérique ? » (Une copie virtuelle du bâtiment, reliée aux capteurs, qui montre en direct ce qui s'y passe.)
 3. « Qu'est-ce qui vous différencie d'une GTB classique ? » (La GTB pilote les équipements, mais chaque installateur nomme les données à sa façon. Nous, on décrit tout dans un modèle commun relié à la maquette, et on ajoute un agent IA qui explique ses décisions.)
-4. « Vous avez accès aux données du campus ? » (Pas encore, c'est une de nos demandes. En attendant, un simulateur produit des mesures réalistes : le projet reste démontrable.)
+4. « Vous avez accès aux données du campus ? » (Pas encore : la démarche auprès des services techniques est prévue avant la séance 4. En attendant, un simulateur produit des mesures réalistes : le projet reste démontrable.)
 5. « Qui fait quoi, et qu'est-ce que toi tu as fait ? » (Sa mission en une phrase, et ce qu'il a déjà produit.)
 
 **Sur l'agent IA (Saoban d'abord, mais tout le monde doit savoir le résumer)**
