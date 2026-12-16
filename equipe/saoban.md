@@ -21,10 +21,11 @@ Savoir interroger la base de mesures du BOS et poser les règles qui détectent 
 *(tenu à jour par son assistant à chaque compte rendu)*
 
 - 15 déc. : base TimescaleDB montée. Dépôt commun ouvert ; installer Antigravity et faire une première session avant la présentation du 16 déc.
+- 16 déc. : `donnees/requetes.sql` (5 requêtes) et `donnees/anomalies.sql` (3 règles) déposés. Préparation de l'oral S3 démarrée (pitch client ok, slides 4-5 et jury à répéter).
 
 ## Compris / à revoir
 
 *(tenu à jour par son assistant)*
 
-- Compris : —
-- À revoir : —
+- Compris : pitch client du projet (gaspillage/inconfort vs jumeau numérique et régulation).
+- À revoir : explication en 2 phrases des requêtes/anomalies SQL, confirmation des tests sur TimescaleDB, définitions des 3 pannes et du simulateur, répétition slides 4-5.
